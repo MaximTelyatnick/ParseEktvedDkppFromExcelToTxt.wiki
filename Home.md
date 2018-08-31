@@ -1,1 +1,1 @@
-[](https://github.com/MaximTelyatnick/ParseEktvedDkppFromExcelToTxt/img/test.png)Welcome to the ParseEktvedDkppFromExcelToTxt wiki!
+[](https://github.com/MaximTelyatnick/ParseEktvedDkppFromExcelToTxt/blob/master/img/test.PNG)Welcome to the ParseEktvedDkppFromExcelToTxt wiki!
